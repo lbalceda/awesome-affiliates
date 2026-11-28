@@ -55,12 +55,11 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 
 ## Books
 
-- [Better World Books](https://www.betterworldbooks.com) - [affiliate information](https://www.betterworldbooks.com/go/affiliate)
-- [Books a Million](https://www.booksamillion.com) - [affiliate information](https://www.booksamillion.com/affiliates/index.html)
+- [Better World Books](https://www.betterworldbooks.com) - [affiliate information](https://www.betterworldbooks.com/go/affiliate) Free to join; manual approval; runs on Impact; commission rate not published.
+- [Books a Million](https://www.booksamillion.com) - [affiliate information](https://www.booksamillion.com/affiliates/index.html) Up to 5% commission on purchases; 30-day cookie; runs on CJ.
 
 ## Code
 
-- [BCMS](https://thebcms.com) - [affiliate information](https://thebcms.com/affiliate)
 - [CSV SafeCheck](https://csv-safecheck.pages.dev/) - [affiliate information](https://csv-safecheck.pages.dev/affiliates) 10% referral links, manual approval, 7-day tracking.
 - [n8n](https://n8n.io/) - [affiliate information](https://n8n.io/affiliates/) 30% on n8n Cloud referrals for the first 12 months; €100 minimum.
 - [Proxydocker](https://www.proxydocker.com/) - [affiliate information](https://www.proxydocker.com/en/affiliate/) Proxy lists checked around the clock, with reliability history and a download API. 50% of the first payment, then 30% of every renewal; recurring; 60-day cookie; automatic approval; $20 minimum by PayPal, Wise, bank transfer or USDT.
@@ -105,8 +104,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 
 ## Events
 
-- [Seatgeek](https://www.seatgeek.com) - [affiliate information](https://seatgeek.com/tba/articles/seatgeek-partner-program-instructions-info/)
-- [Ticketleap](https://www.ticketleap.com) - [affiliate information](https://help.ticketleap.com/hc/en-us/articles/215250978-How-does-the-Ticketleap-referral-program-work-)
+- [Seatgeek](https://www.seatgeek.com) - [affiliate information](https://seatgeek.com/blog/seatgeek-partner-program-instructions-info) Runs on Impact; commission rate not published.
 
 ## Images / Photos
 
@@ -170,7 +168,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Ebay](https://www.ebay.com) - [affiliate information](https://partnernetwork.ebay.com/) Referral links.
 - [Etsy](https://www.etsy.com) - [affiliate information](https://www.etsy.com/help/article/5369?ref=affiliates_landing) Referral links.
 - [Home Depot](https://www.homedepot.com) - [affiliate information](https://www.homedepot.com/c/SF_MS_Affiliate_Program_FAQs) Referral links.
-- [Target](https://www.target.com) - [affiliate information](https://partners.target.com/)
+- [Target](https://www.target.com) - [affiliate information](https://partners.target.com/) Commission on every order placed within the 7-day cookie window, not just the first; manual approval; runs on Impact.
 - [Walmart](https://www.walmart.com) - [affiliate information](https://affiliates.walmart.com/#!/) Referral links, tools to create banners.
 - [Waltrack](https://www.waltrack.dev/) - [affiliate information](https://www.waltrack.dev/affiliates) Walmart price tracker with price history and drop alerts. 30% recurring for 12 months; 60-day attribution, last click; automatic approval; monthly payouts by bank, PayPal or Wise, $50 minimum.
 
@@ -181,11 +179,11 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 
 ## Traditional Affiliate Networks / Marketplaces
 
-- [CJ Affiliate / Commission Junction](https://www.cj.com) - [affiliate information](https://www.cj.com/)
-- [Clickbank](https://www.clickbank.com) - [affiliate information](https://www.clickbank.com/)
+- [CJ Affiliate / Commission Junction](https://www.cj.com) - [affiliate information](https://www.cj.com/publisher) Affiliate network connecting publishers with advertisers. Two payouts a month, in dozens of currencies.
+- [Clickbank](https://www.clickbank.com) - [affiliate information](https://www.clickbank.com/affiliates/) Marketplace of digital products. Free account; revenue-share and CPA offers, with commissions of up to 90%.
 - [Clickwise](https://partners.clickwise.net/developers/) - [affiliate information](https://partners.clickwise.net/en/signup_affiliate/) API & MCP server: program discovery and apply, tracked links, batch deep links, sub-ID reports, signed postbacks and a product search endpoint (by text or GTIN).
 - [Power CM Partners](https://partners.powercm-software.com/) - [affiliate information](https://partners.powercm-software.com/) Free software affiliate network with no exclusivity. Partners can recommend software and track visits, attributed signups, verified sales, and commissions; terms vary by product.
-- [Rakuten](https://www.rakuten.com) - [affiliate information](https://rakutenadvertising.com/)
+- [Rakuten Advertising](https://rakutenadvertising.com/) - [affiliate information](https://rakutenadvertising.com/publishers/) Affiliate network for publishers, with brands in retail, travel, finance and luxury.
 
 ## Transportation
 
@@ -193,11 +191,10 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 
 ## Travel
 
-- [Booking.com](https://www.booking.com) - [affiliate information](https://www.booking.com/affiliate-program/index.html)
-- [Expedia](https://www.expedia.com) - [affiliate information](https://creator.expediagroup.com/)
-- [Hotels.com](https://www.hotels.com) - [affiliate information](https://www.hotels.com/hotel-deals/travel-affiliate-program/)
-- [TravelPayouts](https://www.travelpayouts.com) - [affiliate information](https://www.travelpayouts.com/)
-- [Triptipedia](https://www.triptipedia.com) - [affiliate information](https://www.triptipedia.com/affiliate)
+- [Booking.com](https://www.booking.com) - [affiliate information](https://www.booking.com/affiliate-program/v2/index.html) Free to join through regional affiliate networks such as CJ; commission rate not published.
+- [Expedia](https://www.expedia.com) - [affiliate information](https://creator.expediagroup.com/affiliates) Travel Creator Program covering Expedia, Hotels.com and Vrbo. Up to 4% commission on qualifying bookings; current rates shown after login.
+- [TravelPayouts](https://www.travelpayouts.com) - [affiliate information](https://www.travelpayouts.com/) Travel affiliate platform with 90+ brands for flights, hotels, car rental, insurance and tours. Payouts by PayPal or bank.
+- [Triptipedia](https://www.triptipedia.com) - [affiliate information](https://www.triptipedia.com/affiliate) 5% of tour and activity bookings; 15% recurring monthly for each referred supplier subscription; $50 minimum payout; PayPal or wire transfer.
 
 ## Videos
 
