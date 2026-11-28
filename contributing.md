@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping grow Awesome Affiliates. To add a program, open a pull request that edits [README.md](README.md). You can also reach me on Twitter [@lbalceda](https://twitter.com/lbalceda).
+Thanks for helping grow Awesome Affiliates. To add a program, open a pull request that edits [README.md](README.md). You can also reach me on X [@lbalceda](https://x.com/lbalceda).
 
 ## What belongs here
 
