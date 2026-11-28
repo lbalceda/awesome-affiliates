@@ -204,4 +204,4 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 
 Contributions are welcome. Read the [contribution guidelines](contributing.md) first.
 
-If this list helped you, give it a ⭐, follow [@lbalceda](https://twitter.com/lbalceda) or share it on [Twitter](https://twitter.com/intent/tweet?text=Check%20out%20this%20list%20of%20awesome%20affiliate%20programs%20https%3A%2F%2Fgithub.com%2Flbalceda%2Fawesome-affiliates) so more people can find it.
+If this list helped you, give it a ⭐, follow [@lbalceda](https://x.com/lbalceda) or share it on [X](https://x.com/intent/tweet?text=Check%20out%20this%20list%20of%20awesome%20affiliate%20programs%20https%3A%2F%2Fgithub.com%2Flbalceda%2Fawesome-affiliates) so more people can find it.
