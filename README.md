@@ -65,6 +65,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Proxydocker](https://www.proxydocker.com/) - [affiliate information](https://www.proxydocker.com/en/affiliate/) Proxy lists checked around the clock, with reliability history and a download API. 50% of the first payment, then 30% of every renewal; recurring; 60-day cookie; automatic approval; $20 minimum by PayPal, Wise, bank transfer or USDT.
 - [Stratos](https://stratosapp.dev/) - [affiliate information](https://stratosapp.dev/affiliates/) Native macOS PHP & Laravel dev stack. 35% on Lifetime, 30% recurring on Annual; 60-day cookie; manual approval; monthly PayPal/bank payouts.
 - [SwapChan](https://swapchan.com/) - [affiliate information](https://swapchan.com/partners) Crypto swap aggregator with an embeddable widget, ?ref= links and an MCP server for AI agents. 5 bp (half the 0.1% swap fee) on every referred swap; 30-day cookie; instant signup.
+- [Termalin](https://termal.in/) - [affiliate information](https://termal.in/partners/) SSH client with an encrypted vault and cloud sync for desktop and mobile, with SFTP, RDP and VNC. 20% of Pro and Team payments for 12 months, 10% of a Lifetime licence once; new customers only; $50 minimum payout; bank transfer or USDC via Creem.
 
 ## Communication
 
