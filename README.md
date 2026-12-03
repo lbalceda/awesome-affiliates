@@ -158,6 +158,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Moto](https://motohabit.com/) - [affiliate information](https://motohabit.com/partners) Habit tracker for iPhone, iPad and Mac. €10 flat per Moto Pro Lifetime sale (one-time); 160-day cookie; manual approval; paid twice a month via Creem.
 - [Notion](https://www.notion.com/) - [affiliate information](https://www.notion.com/affiliates) Up to $50 per activated sign-up, plus 20% of year-one revenue; 180-day cookie.
 - [Oakhampton Operations Twin](https://twin.oakhampton.ai) - [affiliate information](https://twin.oakhampton.ai/partners) 20% of net revenue for 12 months per referred client, 30-day tracking, automatic approval.
+- [Qenzo](https://qenzo.ai/) - [affiliate information](https://qenzo.ai/creators) AI voice keyboard for iPhone, Android and desktop. 30% of every payment for 12 months; 30-day attribution; manual approval; $25 minimum payout, paid monthly.
 - [Storepanes](https://bestlatestapps.com/storepanes/) - [affiliate information](https://bestlatestapps.com/storepanes/affiliates/terms/) Browser tool for App Store and Google Play screenshots. 50% of each payment, including renewals, for 12 months from the first click; 60-day first-click cookie; 31-day hold; $20 minimum by Wise or bank transfer.
 
 ## Shopping
