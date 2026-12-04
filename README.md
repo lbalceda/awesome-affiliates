@@ -179,6 +179,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 
 ## Traditional Affiliate Networks / Marketplaces
 
+- [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/) - [directory and open dataset](https://bestaffiliateprograms.cc/data) Independent directory comparing 6,400+ affiliate programs by commission rate, cookie window, recurring payout and network, each term dated with the page it was read from; includes a free 4,132-program JSON/CSV dataset and a keyless MCP server.
 - [CJ Affiliate / Commission Junction](https://www.cj.com) - [affiliate information](https://www.cj.com/publisher) Affiliate network connecting publishers with advertisers. Two payouts a month, in dozens of currencies.
 - [Clickbank](https://www.clickbank.com) - [affiliate information](https://www.clickbank.com/affiliates/) Marketplace of digital products. Free account; revenue-share and CPA offers, with commissions of up to 90%.
 - [Clickwise](https://partners.clickwise.net/developers/) - [affiliate information](https://partners.clickwise.net/en/signup_affiliate/) API & MCP server: program discovery and apply, tracked links, batch deep links, sub-ID reports, signed postbacks and a product search endpoint (by text or GTIN).
