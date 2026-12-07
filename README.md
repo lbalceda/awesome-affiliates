@@ -174,6 +174,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Target](https://www.target.com) - [affiliate information](https://partners.target.com/) Commission on every order placed within the 7-day cookie window, not just the first; manual approval; runs on Impact.
 - [Walmart](https://www.walmart.com) - [affiliate information](https://affiliates.walmart.com/#!/) Referral links, tools to create banners.
 - [Waltrack](https://www.waltrack.dev/) - [affiliate information](https://www.waltrack.dev/affiliates) Walmart price tracker with price history and drop alerts. 30% recurring for 12 months; 60-day attribution, last click; automatic approval; monthly payouts by bank, PayPal or Wise, $50 minimum.
+- [Watchlog](https://www.watchlog.dev/) - [affiliate information](https://www.watchlog.dev/affiliates) Watch price tracker by reference number with price history and drop alerts. 30% recurring for 12 months; 60-day attribution, last click; automatic approval; monthly payouts by bank, PayPal or Wise, $50 minimum.
 
 ## Themes
 
