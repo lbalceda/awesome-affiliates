@@ -168,6 +168,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Amazon](https://www.amazon.com) - [affiliate information](https://affiliate-program.amazon.com/) API & referral links.
 - [Asin](https://www.asin.dev/) - [affiliate information](https://www.asin.dev/affiliates) Amazon price tracker with price history and drop alerts. 30% recurring for 12 months; 60-day attribution, last click; automatic approval; monthly payouts by bank, PayPal or Wise, $50 minimum.
 - [Best Buy](https://www.bestbuy.com) - [affiliate information](https://www.bestbuy.com/site/clp/best-buy-affiliate-program/pcmcat198500050002.c?id=pcmcat198500050002) Referral links.
+- [BrickTrack](https://www.bricktrack.dev/) - [affiliate information](https://www.bricktrack.dev/affiliates) LEGO set price tracker with price history and drop alerts. 30% recurring for 12 months; 60-day attribution, last click; automatic approval; monthly payouts by bank, PayPal or Wise, $50 minimum.
 - [Ebay](https://www.ebay.com) - [affiliate information](https://partnernetwork.ebay.com/) Referral links.
 - [Etsy](https://www.etsy.com) - [affiliate information](https://www.etsy.com/help/article/5369?ref=affiliates_landing) Referral links.
 - [Home Depot](https://www.homedepot.com) - [affiliate information](https://www.homedepot.com/c/SF_MS_Affiliate_Program_FAQs) Referral links.
