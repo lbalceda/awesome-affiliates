@@ -51,6 +51,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Synap402](https://synap402.com/) - [affiliate information](https://synap402.com/referrals.html) OpenAI-compatible inference API for open-weight AI models. 10% of referred spend, up to $500/account; 14-day hold; payout as credit or cash out from $50 in USDC on Base or to a card.
 - [tlooto AI](https://tlooto.com/) - [affiliate information](https://tlooto.com/influencer/en-US) 30% recurring for 12 months; 365-day cookie; $100 minimum.
 - [VideoGen](https://videogen.io/) - [affiliate information](https://videogen.io/affiliate-program) 30% recurring on referred subscriptions; up-to-60-day cookie; monthly payouts; $50 minimum; manual application review.
+- [WebTwizz](https://webtwizz.com/) - [affiliate information](https://webtwizz.com/affiliates) AI builder for websites and native iPhone and Android apps. 30% of subscription payments for 12 months; 90-day cookie; 30-day hold; $50 minimum; monthly PayPal or Wise payouts.
 - [Writesonic](https://writesonic.com/) - [affiliate information](https://writesonic.com/affiliate) 20% recurring for 12 months; 60-day cookie.
 - [Ziztu Clip Maker](https://getziztu.com/clipper) - [affiliate information](https://getziztu.com/affiliates) Turns YouTube, Twitch and Kick streams into vertical clips with captions. 30% of every payment for life; 60-day cookie; automatic approval; 30-day hold; monthly payouts by PayPal, Wise or bank transfer.
 
