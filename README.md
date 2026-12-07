@@ -179,6 +179,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Walmart](https://www.walmart.com) - [affiliate information](https://affiliates.walmart.com/#!/) Referral links, tools to create banners.
 - [Waltrack](https://www.waltrack.dev/) - [affiliate information](https://www.waltrack.dev/affiliates) Walmart price tracker with price history and drop alerts. 30% recurring for 12 months; 60-day attribution, last click; automatic approval; monthly payouts by bank, PayPal or Wise, $50 minimum.
 - [Watchlog](https://www.watchlog.dev/) - [affiliate information](https://www.watchlog.dev/affiliates) Watch price tracker by reference number with price history and drop alerts. 30% recurring for 12 months; 60-day attribution, last click; automatic approval; monthly payouts by bank, PayPal or Wise, $50 minimum.
+- [ZalTrack](https://www.zaltrack.dev/) - [affiliate information](https://www.zaltrack.dev/affiliates) Zalando price tracker with price history and drop alerts. 30% recurring for 12 months; 60-day attribution, last click; automatic approval; monthly payouts by bank, PayPal or Wise, $50 minimum.
 
 ## Themes
 
