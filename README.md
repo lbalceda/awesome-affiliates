@@ -203,6 +203,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 
 - [Booking.com](https://www.booking.com) - [affiliate information](https://www.booking.com/affiliate-program/v2/index.html) Free to join through regional affiliate networks such as CJ; commission rate not published.
 - [Expedia](https://www.expedia.com) - [affiliate information](https://creator.expediagroup.com/affiliates) Travel Creator Program covering Expedia, Hotels.com and Vrbo. Up to 4% commission on qualifying bookings; current rates shown after login.
+- [IMBA Wallet](https://imbawallet.com/) - [affiliate information](https://cpa.imbawallet.com/program) Virtual Visa/MasterCard cards, 150+ country Travel eSIM, 20,000+ digital gift cards, and multi-chain USDT (TON & TRC-20) wallet. 40% lifetime RevShare on net revenue; 30-day attribution window; USDT TRC-20 payouts from 50 USDT (processed within 24 hours).
 - [TravelPayouts](https://www.travelpayouts.com) - [affiliate information](https://www.travelpayouts.com/) Travel affiliate platform with 90+ brands for flights, hotels, car rental, insurance and tours. Payouts by PayPal or bank.
 - [Triptipedia](https://www.triptipedia.com) - [affiliate information](https://www.triptipedia.com/affiliate) 5% of tour and activity bookings; 15% recurring monthly for each referred supplier subscription; $50 minimum payout; PayPal or wire transfer.
 
