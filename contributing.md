@@ -20,7 +20,7 @@ Each entry is one line:
 - **Affiliate information link:** the page that describes the program or lets people sign up. It must load without logging in.
 - **Description:** the terms an affiliate cares about, separated by semicolons: commission rate, how long it's paid (one-time, 12 months, lifetime), cookie or attribution window, approval (automatic or manual), minimum payout and payout methods. For a lesser-known product, one short sentence on what it does can come first.
 - Keep it factual and use the numbers from the program page. No superlatives ("best", "#1", "highest paying"), no emoji and no calls to action.
-- Aim for under 250 characters.
+- Aim for under 300 characters.
 - Start the description with a capital letter and end it with a period.
 - Use `https://` links.
 - Start the description with **18+ adult content.** if the product has adult content.
