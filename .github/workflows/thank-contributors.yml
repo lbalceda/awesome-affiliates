@@ -19,10 +19,24 @@ jobs:
       - name: Comment on the merged pull request
         env:
           GH_TOKEN: ${{ github.token }}
+          # The owner's fine-grained token (Pull requests: read and write), so
+          # comments post as the owner. Without it, or if it stops working,
+          # comments post as github-actions instead.
+          THANKS_TOKEN: ${{ secrets.THANKS_TOKEN }}
           REPO: ${{ github.repository }}
           SHA: ${{ github.sha }}
           OWNER: ${{ github.repository_owner }}
         run: |
+          poster=""
+          if [ -n "$THANKS_TOKEN" ]; then
+            poster=$(GH_TOKEN="$THANKS_TOKEN" gh api user --jq .login 2>/dev/null) || poster=""
+            if [ -n "$poster" ]; then
+              echo "Comments will post as $poster."
+            else
+              echo "::warning::THANKS_TOKEN didn't work, so comments will post as github-actions. It may have expired."
+            fi
+          fi
+
           # Merged pull requests by people other than the owner and not bots.
           # GitHub can take a moment to link a new commit to its pull request,
           # so try a few times before deciding the push had none.
@@ -35,7 +49,12 @@ jobs:
             [ -z "$number" ] && continue
             [ "$type" = "Bot" ] && continue
             [ "$author" = "$OWNER" ] && continue
-            gh pr comment "$number" --repo "$REPO" --body "Thanks for the addition, @$author! It's merged and live in the list.
+            body="Thanks for the addition, @$author! It's merged and live in the list.
 
           If you find Awesome Affiliates useful, a ⭐ or a share helps more people find it."
+            if [ -n "$poster" ]; then
+              GH_TOKEN="$THANKS_TOKEN" gh pr comment "$number" --repo "$REPO" --body "$body" && continue
+              echo "::warning::THANKS_TOKEN couldn't comment on #$number, so github-actions will post instead."
+            fi
+            gh pr comment "$number" --repo "$REPO" --body "$body"
           done
