@@ -1,29 +1,41 @@
 name: Thank contributors
 
-# pull_request_target lets the comment post on PRs from forks. It's safe here
-# because the job never checks out or runs code from the pull request.
+# Runs when something lands on main and thanks the author of the pull request
+# that was merged. It uses push rather than pull_request_target, which GitHub
+# blocks by default on public repositories. It never checks out or runs code
+# from a pull request.
 on:
-  pull_request_target:
-    types: [closed]
+  push:
+    branches: [main]
 
 permissions:
+  contents: read
   pull-requests: write
 
 jobs:
   thank:
-    if: >-
-      github.event.pull_request.merged == true &&
-      github.event.pull_request.user.login != github.repository_owner &&
-      github.event.pull_request.user.type != 'Bot'
     runs-on: ubuntu-latest
     steps:
       - name: Comment on the merged pull request
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
-          AUTHOR: ${{ github.event.pull_request.user.login }}
+          SHA: ${{ github.sha }}
+          OWNER: ${{ github.repository_owner }}
         run: |
-          gh pr comment "$PR_NUMBER" --repo "$REPO" --body "Thanks for the addition, @$AUTHOR! It's merged and live in the list.
+          # Merged pull requests by people other than the owner and not bots.
+          # GitHub can take a moment to link a new commit to its pull request,
+          # so try a few times before deciding the push had none.
+          for attempt in 1 2 3; do
+            prs=$(gh api "repos/$REPO/commits/$SHA/pulls" --jq '.[] | select(.merged_at != null) | "\(.number) \(.user.login) \(.user.type)"')
+            [ -n "$prs" ] && break
+            sleep 10
+          done
+          printf '%s\n' "$prs" | while read -r number author type; do
+            [ -z "$number" ] && continue
+            [ "$type" = "Bot" ] && continue
+            [ "$author" = "$OWNER" ] && continue
+            gh pr comment "$number" --repo "$REPO" --body "Thanks for the addition, @$author! It's merged and live in the list.
 
           If you find Awesome Affiliates useful, a ⭐ or a share helps more people find it."
+          done
