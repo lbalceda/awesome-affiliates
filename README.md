@@ -166,6 +166,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 ## Productivity Tools
 
 - [aiFetchly](https://www.aifetchly.com) - [affiliate information](https://www.aifetchly.com/affiliate) Open-source desktop AI agent for business automation. 20% recurring direct commission, 5% recurring second-tier commission, 90-day last-click tracking, PayPal payouts, $50 minimum payout.
+- [Bitrix24](https://www.bitrix24.com/) - [affiliate information](https://partners.bitrix24.com/) CRM, tasks, projects and team communication in one workspace. Reseller program, not an affiliate program: partners buy licenses at a 20% (Bronze), 40% (Silver) or 50% (Gold) discount and resell at list price; manual approval.
 - [BrandQuill](https://brandquill.app/) - [affiliate information](https://brandquill.app/affiliates) 30% referral link, automatic approval, 30-day tracking.
 - [DokuTrak](https://dokutrak.com) - [affiliate information](https://dokutrak.com/partners) Client document collection for accountants, bookkeepers and lawyers. 40% of paid invoices for the first 12 months, then 20% recurring while the customer stays; 90-day last-click tracking; automatic approval; PayPal or bank payouts, $50 minimum.
 - [ExportMyWallet](https://www.exportmywallet.com/) - [affiliate information](https://www.exportmywallet.com/tax/partners/) UK and US crypto tax reports. 30% of every Tax payment for a customer's first 12 months, 10% off with the partner's code, self-serve sign-up, monthly PayPal or bank payouts from £25 / $30.
