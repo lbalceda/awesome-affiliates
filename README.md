@@ -194,6 +194,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Ebay](https://www.ebay.com) - [affiliate information](https://partnernetwork.ebay.com/) Referral links.
 - [Etsy](https://www.etsy.com) - [affiliate information](https://www.etsy.com/help/article/5369?ref=affiliates_landing) Referral links.
 - [Home Depot](https://www.homedepot.com) - [affiliate information](https://www.homedepot.com/c/SF_MS_Affiliate_Program_FAQs) Referral links.
+- [PriceBell](https://www.pricebell.dev/) - [affiliate information](https://www.pricebell.dev/affiliates) Google Shopping price tracker with price history and drop alerts. 30% recurring for 12 months; 60-day attribution, last click; automatic approval; monthly payouts by bank, PayPal or Wise, $50 minimum.
 - [Target](https://www.target.com) - [affiliate information](https://partners.target.com/) Commission on every order placed within the 7-day cookie window, not just the first; manual approval; runs on Impact.
 - [Walmart](https://www.walmart.com) - [affiliate information](https://affiliates.walmart.com/#!/) Referral links, tools to create banners.
 - [Waltrack](https://www.waltrack.dev/) - [affiliate information](https://www.waltrack.dev/affiliates) Walmart price tracker with price history and drop alerts. 30% recurring for 12 months; 60-day attribution, last click; automatic approval; monthly payouts by bank, PayPal or Wise, $50 minimum.
