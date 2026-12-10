@@ -46,6 +46,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Murf](https://murf.ai/) - [affiliate information](https://murf.ai/partner-with-us/affiliate) 20% recurring for 24 months; 90-day cookie.
 - [Newly](https://newly.app/) - [affiliate information](https://newly.app/affiliates) 60% of each referred new customer's revenue for their first 6 months; 30-day cookie; monthly NET-15 payouts, $0 minimum.
 - [OpusClip](https://www.opus.pro/) - [affiliate information](https://www.opus.pro/affiliate) 25% recurring for the first year; paid by PayPal.
+- [Plot Party](https://plotparty.ai/) - [affiliate information](https://plotparty.ai/affiliate-program) AI microdrama and multi-shot video production studio. 25% of subscription payments for the first 3 months (30% above $8,000 in referred sales; credit packs excluded); 30-day cookie; manual approval; monthly PayPal payouts after a 30-day hold, $30 minimum.
 - [ReelsCut](https://reelscut.ai/) - [affiliate information](https://reelscut.ai/affiliate) 30% recurring for life, no cap; 180-day attribution; paid via Creem.
 - [RefVid](https://refvid.com/) - [affiliate information](https://refvid.com/affiliates) AI videos that keep a character or product the same in every shot. 30% of credit packs with no end date and of monthly plans for 12 months; 20% of yearly plans; 60-day cookie; manual approval; monthly PayPal or Wise payouts, $50 minimum.
 - [Retell AI](https://www.retellai.com/) - [affiliate information](https://www.retellai.com/affiliate) 15% recurring for 12 months; 90-day cookie.
