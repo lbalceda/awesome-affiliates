@@ -59,6 +59,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [VideoGen](https://videogen.io/) - [affiliate information](https://videogen.io/affiliate-program) 30% recurring on referred subscriptions; up-to-60-day cookie; monthly payouts; $50 minimum; manual application review.
 - [WebTwizz](https://webtwizz.com/) - [affiliate information](https://webtwizz.com/affiliates) AI builder for websites and native iPhone and Android apps. 30% of subscription payments for 12 months; 90-day cookie; 30-day hold; $50 minimum; monthly PayPal or Wise payouts.
 - [Writesonic](https://writesonic.com/) - [affiliate information](https://writesonic.com/affiliate) 20% recurring for 12 months; 60-day cookie.
+- [X-APIKEY](https://x-apikey.com/) - [affiliate information](https://x-apikey.com/affiliate) AI API gateway and digital storefront. 5% of the selling price on digital resources and ComfyUI workflows, not API usage; share links earn on one order a month, Merchant API orders uncapped; permanent referral code; automatic approval; $2 minimum, $1 fee per bank or USDT withdrawal.
 - [Ziztu Clip Maker](https://getziztu.com/clipper) - [affiliate information](https://getziztu.com/affiliates) Turns YouTube, Twitch and Kick streams into vertical clips with captions. 30% of every payment for life; 60-day cookie; automatic approval; 30-day hold; monthly payouts by PayPal, Wise or bank transfer.
 
 ## Books
