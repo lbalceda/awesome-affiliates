@@ -149,6 +149,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Hunter](https://hunter.io/) - [affiliate information](https://hunter.io/affiliate-program) 30% recurring; 30-day cookie; $100 minimum.
 - [Kit](https://kit.com/) - [affiliate information](https://kit.com/affiliate) Email marketing for creators, formerly ConvertKit. 50% of each referral's first 12 months; 10% recurring for as long as they stay once you refer 10 paying customers in a year; 90-day cookie.
 - [LaunchSpy](https://launchspy.io/) - [affiliate information](https://partners.launchspy.io/register) 40% recurring for the customer's lifetime; promo code with no expiry plus referral link with 60-day cookie; €50 minimum.
+- [Lexicon SEO](https://lexiconseo.com/) - [affiliate information](https://lexiconseo.com/affiliates/) Technical SEO and AI-visibility audit agent that works through MCP. 30% recurring for 12 months on paid plans; 30-day cookie; instant approval; runs on Affitor.
 - [LinkBunny](https://getlinkbunny.com/) - [affiliate information](https://getlinkbunny.com/affiliates) Coding-agent workflow for contextual nofollow link exchanges. 30% recurring for 12 months; 60-day cookie; manual approval; $50 minimum payout.
 - [MailerLite](https://www.mailerlite.com/) - [affiliate information](https://www.mailerlite.com/affiliate) 30% recurring commission for as long as the referral stays a paying customer.
 - [Mangools](https://mangools.com/) - [affiliate information](https://mangools.com/affiliate-program) 25%, 30% or 35% by tier; recurring.
