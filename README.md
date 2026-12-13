@@ -217,6 +217,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 
 ## Traditional Affiliate Networks / Marketplaces
 
+- [AffiliateTable](https://affiliatetable.com/) - [directory and open dataset](https://affiliatetable.com/data/) Free directory of affiliate programs by commission, cookie length, who can join from each country and payout method, each fact linked to the program's own page with the date it was read; facts it could not confirm are marked as such. Made by FreshStore. CSV and JSON data under CC BY 4.0.
 - [Awin](https://www.awin.com/) - [affiliate information](https://www.awin.com/us/publishers/content-creator-influencer) Affiliate network with 30,000+ brands; no minimum follower count for creators; payouts by ACH, SEPA, BACS or Payoneer.
 - [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/) - [directory and open dataset](https://bestaffiliateprograms.cc/data) Independent directory comparing 6,500+ affiliate programs by commission rate, cookie window, recurring payout and network, each term dated with the page it was read from; includes a free 4,178-program JSON/CSV dataset and a keyless MCP server.
 - [CJ Affiliate / Commission Junction](https://www.cj.com) - [affiliate information](https://www.cj.com/publisher) Affiliate network connecting publishers with advertisers. Two payouts a month, in dozens of currencies.
