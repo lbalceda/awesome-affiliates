@@ -172,6 +172,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 ## Productivity Tools
 
 - [aiFetchly](https://www.aifetchly.com) - [affiliate information](https://www.aifetchly.com/affiliate) Open-source desktop AI agent for business automation. 20% recurring direct commission, 5% recurring second-tier commission, 90-day last-click tracking, PayPal payouts, $50 minimum payout.
+- [BookingMachine](https://bookingmachine.io/) - [affiliate information](https://bookingmachine.io/partners) Online booking and quoting for local service businesses. 30% of each plan payment for a business's first 12 months; 90-day link window; automatic approval; monthly bill credit (no minimum) or PayPal or Wise from $50.
 - [BrandQuill](https://brandquill.app/) - [affiliate information](https://brandquill.app/affiliates) 30% referral link, automatic approval, 30-day tracking.
 - [DokuTrak](https://dokutrak.com) - [affiliate information](https://dokutrak.com/partners) Client document collection for accountants, bookkeepers and lawyers. 40% of paid invoices for the first 12 months, then 20% recurring while the customer stays; 90-day last-click tracking; automatic approval; PayPal or bank payouts, $50 minimum.
 - [ExportMyWallet](https://www.exportmywallet.com/) - [affiliate information](https://www.exportmywallet.com/tax/partners/) UK and US crypto tax reports. 30% of every Tax payment for a customer's first 12 months, 10% off with the partner's code, self-serve sign-up, monthly PayPal or bank payouts from £25 / $30.
