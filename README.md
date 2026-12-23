@@ -166,6 +166,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Seonix](https://seonix.ai/) - [affiliate information](https://seonix.ai/affiliate) SEO autopilot that writes and publishes articles to a site. 50% of each referred customer's first 12 charges; 30-day cookie; manual approval; $49 minimum via PayPal.
 - [sprkly](https://sprkly.app/) - [affiliate information](https://sprkly.app/affiliates) Social media scheduler with comment and DM automation for Instagram, TikTok, YouTube and 6 more apps. 30% recurring for 12 months; 60-day cookie; monthly payouts by Wise or PayPal, $50 minimum; manual application review.
 - [Surfer](https://surfer.ai/) - [affiliate information](https://surfer.ai/affiliate-program/) 75–125% of a monthly subscriber's first payment, or 15–25% of an annual, by tier; 90-day cookie.
+- [Upload-Post](https://www.upload-post.com/) - [affiliate information](https://www.upload-post.com/affiliates) Social media posting API and MCP server for 10+ networks. 50% recurring for the customer's lifetime; 60-day last-click cookie; manual approval; monthly PayPal payouts, no minimum.
 
 ## Music / Sounds
 
