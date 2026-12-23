@@ -117,7 +117,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [JG Core Academy](https://jgcore.com/academy) - [affiliate information](https://jgcore.com/earn?src=awesome-affiliates) Up to 40% per sale (rates vary by product, can change); 60-day cookie; £50 minimum.
 - [Kartra](https://kartra.com/) - [affiliate information](https://kartra.com/partners/) Up to 40% recurring for the first 12 months.
 - [Podia](https://www.podia.com/) - [affiliate information](https://affiliates.podia.com/) 30% on all sales through your link for the first 12 months; 90-day cookie; $50 minimum.
-- [Sidechair](https://sidechair.trading/) - [affiliate information](https://sidechair.io/creators/) Trading charts with an AI coach that teaches your own strategy. 30% recurring for life; no minimum payout; paid monthly; free Pro for life for partners.
+- [Sidechair](https://sidechair.trading/) - [affiliate information](https://sidechair.io/creators/) Trading charts with an AI coach that teaches your own strategy. 30% recurring for life; 30-day cookie; no minimum payout; paid monthly by PayPal or Wise; free Pro for life for partners.
 - [Skillshare](https://www.skillshare.com/) - [affiliate information](https://www.skillshare.com/en/affiliates) 20% per new paying customer, up to $34; 30-day cookie; monthly payouts through Impact.
 - [systeme.io](https://systeme.io/) - [affiliate information](https://systeme.io/affiliate-program) 60% on every sale; recurring; $30 minimum.
 - [Teachable](https://www.teachable.com/) - [affiliate information](https://www.teachable.com/partners) 30% recurring for the first year; 30-day cookie.
