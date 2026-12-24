@@ -169,6 +169,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [sprkly](https://sprkly.app/) - [affiliate information](https://sprkly.app/affiliates) Social media scheduler with comment and DM automation for Instagram, TikTok, YouTube and 6 more apps. 30% recurring for 12 months; 60-day cookie; monthly payouts by Wise or PayPal, $50 minimum; manual application review.
 - [Surfer](https://surfer.ai/) - [affiliate information](https://surfer.ai/affiliate-program/) 75–125% of a monthly subscriber's first payment, or 15–25% of an annual, by tier; 90-day cookie.
 - [Upload-Post](https://www.upload-post.com/) - [affiliate information](https://www.upload-post.com/affiliates) Social media posting API and MCP server for 10+ networks. 50% recurring for the customer's lifetime; 60-day last-click cookie; manual approval; monthly PayPal payouts, no minimum.
+- [ValidEmail](https://validemail.net/) - [affiliate information](https://validemail.net/partners) Email verification for lists and sign-up forms. 50% of a new customer's first order, then 10% of later orders for 12 months; 90-day first-click cookie; manual approval; monthly PayPal payouts, $50 minimum.
 
 ## Music / Sounds
 
