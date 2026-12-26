@@ -88,6 +88,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 
 ## Creator Platforms / Media
 
+- [Adult Model Protection](https://adultmodelprotection.com/) - [affiliate information](https://adultmodelprotection.com/affiliates) Finds leaked copies of adult creators' content and sends takedown notices. 30% recurring for up to 12 months; 90-day cookie; Net-30 payouts by PayPal or Wise.
 - [Stilcam](https://stilcam.com) - [affiliate information](https://stilcam.com/affiliate) **18+ adult content.** Flat $4.99 per referral that buys premium; 30-day cookie.
 
 ## Domains / Hosting
