@@ -117,6 +117,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Coursera](https://www.coursera.org/) - [affiliate information](https://www.coursera.org/about/affiliates) 15% to 45% of eligible purchases made within 30 days of the click, plus performance bonuses.
 - [JG Core Academy](https://jgcore.com/academy) - [affiliate information](https://jgcore.com/earn?src=awesome-affiliates) Up to 40% per sale (rates vary by product, can change); 60-day cookie; £50 minimum.
 - [Kartra](https://kartra.com/) - [affiliate information](https://kartra.com/partners/) Up to 40% recurring for the first 12 months.
+- [Know My Five](https://knowmyfive.com/) - [affiliate information](https://knowmyfive.com/affiliates) Big Five personality test with paid reports. US$6 per sale, one-time; 30-day link window; manual approval; monthly payouts by PayPal or Interac e-Transfer after a 30-day hold.
 - [Podia](https://www.podia.com/) - [affiliate information](https://affiliates.podia.com/) 30% on all sales through your link for the first 12 months; 90-day cookie; $50 minimum.
 - [Sidechair](https://sidechair.trading/) - [affiliate information](https://sidechair.io/creators/) Trading charts with an AI coach that teaches your own strategy. 30% recurring for life; 30-day cookie; no minimum payout; paid monthly by PayPal or Wise; free Pro for life for partners.
 - [Skillshare](https://www.skillshare.com/) - [affiliate information](https://www.skillshare.com/en/affiliates) 20% per new paying customer, up to $34; 30-day cookie; monthly payouts through Impact.
