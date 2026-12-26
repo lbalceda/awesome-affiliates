@@ -31,6 +31,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Buildy.ai](https://buildy.ai/) - [affiliate information](https://buildy.ai/affiliates) AI business builder for websites, apps and automations. 100% first-month commission; 15% lifetime recurring commission thereafter.
 - [CareerBoom](https://careerboom.ai/) - [affiliate information](https://careerboom.ai/en/affiliate) AI career workspace for resumes, cover letters and job search automation. 30% recurring for 12 months; 30-day last-click cookie; 45-day hold; monthly PayPal payouts, no minimum.
 - [Descript](https://www.descript.com/) - [affiliate information](https://www.descript.com/affiliate) $25 per new subscriber.
+- [DexTrading](https://dextrading.com/) - [affiliate information](https://dextrading.com/earn) Crypto trading platform with an AI copilot and copy trading. 20% of referred traders' swap and copy-trade fees for as long as they trade; tied to the inviter on their first trade through the link; no account needed; weekly payouts in SOL, BNB or ETH, $5 minimum.
 - [ElevenLabs](https://elevenlabs.io/) - [affiliate information](https://elevenlabs.io/affiliates) Up to 22% of payments for the first 12 months.
 - [English Test Coach](https://englishtestcoach.com/) - [affiliate information](https://englishtestcoach.com/affiliates) AI IELTS writing checker that estimates band scores and tells students what to revise next. 30% of payments for each customer's first 12 months (40% for founding affiliates who join before 31 March 2027).
 - [FluxNote](https://fluxnote.io/) - [affiliate information](https://fluxnote.io/affiliates) AI studio for video, images and voice. 25% of payments for each customer's first 12 months; 60-day cookie; monthly payouts by PayPal or Wise, $25 minimum.
@@ -51,6 +52,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Plot Party](https://plotparty.ai/) - [affiliate information](https://plotparty.ai/affiliate-program) AI microdrama and multi-shot video production studio. 25% of subscription payments for the first 3 months (30% above $8,000 in referred sales; credit packs excluded); 30-day cookie; manual approval; monthly PayPal payouts after a 30-day hold, $30 minimum.
 - [ReelsCut](https://reelscut.ai/) - [affiliate information](https://reelscut.ai/affiliate) 30% recurring for life, no cap; 180-day attribution; paid via Creem.
 - [RefVid](https://refvid.com/) - [affiliate information](https://refvid.com/affiliates) AI videos that keep a character or product the same in every shot. 30% of credit packs with no end date and of monthly plans for 12 months; 20% of yearly plans; 60-day cookie; manual approval; monthly PayPal or Wise payouts, $50 minimum.
+- [Renderzy](https://renderzy.com/) - [affiliate information](https://renderzy.com/affiliates/) Pay-per-use AI video and image studio with one-time credit packs. 25% lifetime commission on all credit packs and top-ups; 180-day cookie; manual approval; payouts on the 1st and 15th via Creem, $50 minimum.
 - [Retell AI](https://www.retellai.com/) - [affiliate information](https://www.retellai.com/affiliate) 15% recurring for 12 months; 90-day cookie.
 - [Rytr](https://rytr.me/) - [affiliate information](https://rytr.me/affiliates) 30% recurring for 12 months; 60-day cookie.
 - [SkipCalls](https://skipcalls.com/) - [affiliate information](https://skipcalls.com/affiliates) AI receptionist that answers small-business phone calls 24/7. $45 flat per referred business after its second monthly payment or a yearly plan; automatic approval; monthly payouts by PayPal, Zelle, Wise, bank transfer or crypto, no minimum.
@@ -88,6 +90,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 
 ## Creator Platforms / Media
 
+- [Adult Model Protection](https://adultmodelprotection.com/) - [affiliate information](https://adultmodelprotection.com/affiliates) Finds leaked copies of adult creators' content and sends takedown notices. 30% recurring for up to 12 months; 90-day cookie; Net-30 payouts by PayPal or Wise.
 - [Stilcam](https://stilcam.com) - [affiliate information](https://stilcam.com/affiliate) **18+ adult content.** Flat $4.99 per referral that buys premium; 30-day cookie.
 
 ## Domains / Hosting
@@ -116,8 +119,9 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Coursera](https://www.coursera.org/) - [affiliate information](https://www.coursera.org/about/affiliates) 15% to 45% of eligible purchases made within 30 days of the click, plus performance bonuses.
 - [JG Core Academy](https://jgcore.com/academy) - [affiliate information](https://jgcore.com/earn?src=awesome-affiliates) Up to 40% per sale (rates vary by product, can change); 60-day cookie; £50 minimum.
 - [Kartra](https://kartra.com/) - [affiliate information](https://kartra.com/partners/) Up to 40% recurring for the first 12 months.
+- [Know My Five](https://knowmyfive.com/) - [affiliate information](https://knowmyfive.com/affiliates) Big Five personality test with paid reports. US$6 per sale, one-time; 30-day link window; manual approval; monthly payouts by PayPal or Interac e-Transfer after a 30-day hold.
 - [Podia](https://www.podia.com/) - [affiliate information](https://affiliates.podia.com/) 30% on all sales through your link for the first 12 months; 90-day cookie; $50 minimum.
-- [Sidechair](https://sidechair.trading/) - [affiliate information](https://sidechair.io/creators/) Trading charts with an AI coach that teaches your own strategy. 30% recurring for life; 30-day cookie; no minimum payout; paid monthly by PayPal or Wise; free Pro for life for partners.
+- [Sidechair](https://sidechair.trading/) - [affiliate information](https://sidechair.trading/partners) Trading charts with an AI coach that teaches your own strategy. 30% recurring for life; 90-day cookie; no minimum payout; paid monthly by PayPal or Wise; free Pro for life for partners.
 - [Skillshare](https://www.skillshare.com/) - [affiliate information](https://www.skillshare.com/en/affiliates) 20% per new paying customer, up to $34; 30-day cookie; monthly payouts through Impact.
 - [systeme.io](https://systeme.io/) - [affiliate information](https://systeme.io/affiliate-program) 60% on every sale; recurring; $30 minimum.
 - [Teachable](https://www.teachable.com/) - [affiliate information](https://www.teachable.com/partners) 30% recurring for the first year; 30-day cookie.
@@ -144,10 +148,12 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [ActiveCampaign](https://www.activecampaign.com/) - [affiliate information](https://www.activecampaign.com/partners/affiliate) 20–30% of subscription value, rising with new business and retention; recurring.
 - [Aweber](https://www.aweber.com) - [affiliate information](https://www.aweber.com/advocates.htm) 30% to 50% recurring commission for the lifetime of paid accounts, by the number of paid accounts referred in the past 12 months.
 - [beehiiv](https://www.beehiiv.com/) - [affiliate information](https://www.beehiiv.com/partners) 50–60%, tiered: 50% Bronze, 55% Silver, 60% Gold; recurring; 60-day cookie.
+- [BulkPublish](https://www.bulkpublish.com) - [affiliate information](https://www.bulkpublish.com/affiliates/) Social media scheduler for 15 networks with an API and MCP server. 30% recurring for as long as the customer stays; 30-day referral window; free to join, no minimum audience.
 - [ClickFunnels](https://www.clickfunnels.com/) - [affiliate information](https://www.clickfunnels.com/affiliate-program) 30% recurring commission each month on all active referred accounts.
 - [Convertlyft](https://convertlyft.com/) - [affiliate information](https://convertlyft.com/affiliates) Web analytics, CRO and SEO tool. 30% of every payment recurring for 12 months, no cap; 30-day last-click cookie; monthly PayPal, $20 minimum.
 - [FreshStore](https://www.freshstore.com/) - [affiliate information](https://www.freshstore.com/affiliates) Affiliate site builder. 20% recurring for as long as the member stays; cookie never expires; PayPal, $20 minimum.
 - [GetResponse](https://www.getresponse.com) - [affiliate information](https://www.getresponse.com/affiliate-programs) 40% recurring commission for 12 months, rising to 50% after 50 sales and 60% after 100 sales in 12 months; 90-day cookie; manual approval; runs on PartnerStack.
+- [HoneyCold](https://honeycold.com/) - [affiliate information](https://honeycold.com/partenaires) French B2B prospecting CRM that finds local businesses and prepares calls. 35% of subscription payments of €15 or more for 12 months; 90-day tracking if the visitor agrees; manual approval; monthly bank transfer, €30 minimum.
 - [HubSpot](https://www.hubspot.com/) - [affiliate information](https://www.hubspot.com/affiliates) 30% recurring for up to one year, up to $1,000+ per sale; 180-day cookie; $10 minimum.
 - [Hunter](https://hunter.io/) - [affiliate information](https://hunter.io/affiliate-program) 30% recurring; 30-day cookie; $100 minimum.
 - [Kit](https://kit.com/) - [affiliate information](https://kit.com/affiliate) Email marketing for creators, formerly ConvertKit. 50% of each referral's first 12 months; 10% recurring for as long as they stay once you refer 10 paying customers in a year; 90-day cookie.
@@ -169,6 +175,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [sprkly](https://sprkly.app/) - [affiliate information](https://sprkly.app/affiliates) Social media scheduler with comment and DM automation for Instagram, TikTok, YouTube and 6 more apps. 30% recurring for 12 months; 60-day cookie; monthly payouts by Wise or PayPal, $50 minimum; manual application review.
 - [Surfer](https://surfer.ai/) - [affiliate information](https://surfer.ai/affiliate-program/) 75–125% of a monthly subscriber's first payment, or 15–25% of an annual, by tier; 90-day cookie.
 - [Upload-Post](https://www.upload-post.com/) - [affiliate information](https://www.upload-post.com/affiliates) Social media posting API and MCP server for 10+ networks. 50% recurring for the customer's lifetime; 60-day last-click cookie; manual approval; monthly PayPal payouts, no minimum.
+- [ValidEmail](https://validemail.net/) - [affiliate information](https://validemail.net/partners) Email verification for lists and sign-up forms. 50% of a new customer's first order, then 10% of later orders for 12 months; 90-day first-click cookie; manual approval; monthly PayPal payouts, $50 minimum.
 
 ## Music / Sounds
 
@@ -187,11 +194,13 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Genaya](https://genaya.com/) - [affiliate information](https://affiliate.genaya.com/) Business operations software with scheduling, billing, payments, analytics and AI. 15%, 20% or 25% of a referred customer's payments for 12 months, by tier; 60-day attribution; manual approval; monthly NET-30 payouts by bank transfer, $50 minimum.
 - [Google Workspace](https://workspace.google.com/) - [affiliate information](https://workspace.google.com/referral-program/) One-time reward per new user referred, up to 200 users a year; US rates are $8 to $23 per user, by plan.
 - [Iruka](https://iruka.sh/) - [affiliate information](https://iruka.lemonsqueezy.com/affiliates) Native Mac file manager with dual panes and a terminal that follows your folder. 30% per sale, up to $18; 60-day cookie; $10 minimum payout; NET30.
+- [LOST END FOUND Mac apps](https://lostendfound.com/) - [affiliate information](https://lostendfound.com/affiliates/) Seven native Mac apps, including SCORM Lab and Markdown Tasks. 25% of direct purchases before tax, one-time; 60-day cookie; manual approval; $25 minimum payout, monthly by PayPal.
 - [Make](https://www.make.com/) - [affiliate information](https://www.make.com/en/affiliate) Visual automation platform for connecting apps. 35% of referrals' payments for 12 months; 30-day cookie; $100 minimum payout, paid through Wise.
 - [monday.com](https://monday.com/) - [affiliate information](https://monday.com/affiliate-program) Up to 100% of a customer's first-year sales, by tier.
 - [Moto](https://motohabit.com/) - [affiliate information](https://motohabit.com/partners) Habit tracker for iPhone, iPad and Mac. €10 flat per Moto Pro Lifetime sale (one-time); 160-day cookie; manual approval; paid twice a month via Creem.
 - [NexaPilot](https://nexapilot.xyz/) - [affiliate information](https://nexapilot.xyz/partners) Overdue invoice follow-ups by email and WhatsApp, with QuickBooks Online and Xero sync. 40% recurring for the customer's lifetime on subscriptions ($19–$99/mo); automatic approval; $50 minimum; monthly payouts by Wise, PayPal or bank transfer.
 - [Notion](https://www.notion.com/) - [affiliate information](https://www.notion.com/affiliates) Up to $50 per activated sign-up, plus 20% of year-one revenue; 180-day cookie.
+- [Nyria](https://nyria.io/) - [affiliate information](https://nyria.io/affiliate) Turns trade alerts into orders at your own broker. 25% of every payment while the referral keeps paying; 365-day link; no minimum payout; monthly Stripe payouts after a 30-day hold.
 - [Oakhampton Operations Twin](https://twin.oakhampton.ai) - [affiliate information](https://twin.oakhampton.ai/partners) 20% of net revenue for 12 months per referred client, 30-day tracking, automatic approval.
 - [Qenzo](https://qenzo.ai/) - [affiliate information](https://qenzo.ai/creators) AI voice keyboard for iPhone, Android and desktop. 30% of every payment for 12 months; 30-day attribution; manual approval; $25 minimum payout, paid monthly.
 - [SpamRescue](https://spamrescue.swiftsoftlabs.com/) - [affiliate information](https://www.swiftsoftlabs.com/partners/spamrescue) Finds real business inquiries in the spam folder. 30% of every payment for 12 months (20% for partners who join from 2027); 60-day cookie; open sign-up; $50 minimum payout via Wise.
@@ -207,6 +216,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [B&H Photo Video](https://www.bhphotovideo.com/) - [affiliate information](https://affiliates.bhphotovideo.com/Agreement.htm) 2% of sales for the first 3 months, then 3% if eligible; $20 minimum, paid monthly by check.
 - [Best Buy](https://www.bestbuy.com) - [affiliate information](https://www.bestbuy.com/site/clp/best-buy-affiliate-program/pcmcat198500050002.c?id=pcmcat198500050002) Referral links.
 - [BrickTrack](https://www.bricktrack.dev/) - [affiliate information](https://www.bricktrack.dev/affiliates) LEGO set price tracker with price history and drop alerts. 30% recurring for 12 months; 60-day attribution, last click; automatic approval; monthly payouts by bank, PayPal or Wise, $50 minimum.
+- [Dropify](https://dropify.cloud/) - [affiliate information](https://dropify.cloud/creators) Drop and restock alerts for official artist, band and brand merch. $5 one-time per All Access sale to a new account; 90-day window, first link counts; join by email; paid 14 days after the sale; first round capped at $100 across all creators.
 - [Ebay](https://www.ebay.com) - [affiliate information](https://partnernetwork.ebay.com/) Referral links.
 - [Etsy](https://www.etsy.com) - [affiliate information](https://www.etsy.com/help/article/5369?ref=affiliates_landing) Referral links.
 - [FORÊ](https://forerui.com/) - [affiliate information](https://forerui.com/affiliates) Studio selling printable Chinese blessing seals. 50% on the $9.99 Starter Seal and 30% on other seals; 10% second tier on recruits; 30-day cookie; PayPal payout, $5 minimum, after the 14-day refund window.
@@ -260,6 +270,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 ## Videos
 
 - [CartViral](https://cartviral.com) - [affiliate information](https://cartviral.com/referral) 30% lifetime recurring referral link, 60-day cookie.
+- [DanceLogo](https://dancelogo.com/) - [affiliate information](https://dancelogo.com/affiliates/) Browser-based logo animation. 50% of a new customer's first 1-Year Access pass, one-time; 30-day last-click window with cookie consent; automatic approval; monthly PayPal payouts after a 30-day hold, $20 minimum.
 - [RenderLion](https://renderlion.com/) - [affiliate information](https://renderlion.com/affiliates/) AI video generation from webpages, scripts and photos. 30% of a new customer's Pro, credit pack and top-up payments for 12 months; 30-day last-click window with cookie consent; monthly PayPal payouts after a 30-day hold, $20 minimum.
 - [Riverside](https://riverside.com/) - [affiliate information](https://riverside.com/affiliate-program) Podcast and video recording studio in the browser. Up to 20% commission per referred customer, up to $85+ per sale.
 - [VEED](https://www.veed.io/) - [affiliate information](https://www.veed.io/affiliate) Online video editor. 20% of the first payment plus 20% recurring; bonus commissions up to 50%.
