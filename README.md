@@ -260,6 +260,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 ## Videos
 
 - [CartViral](https://cartviral.com) - [affiliate information](https://cartviral.com/referral) 30% lifetime recurring referral link, 60-day cookie.
+- [DanceLogo](https://dancelogo.com/) - [affiliate information](https://dancelogo.com/affiliates/) Browser-based logo animation. 50% once on a new customer’s first eligible 1-Year Access pass. 30 days, last eligible click with consent. Monthly PayPal payouts in USD from $20 after a 30-day hold.
 - [Riverside](https://riverside.com/) - [affiliate information](https://riverside.com/affiliate-program) Podcast and video recording studio in the browser. Up to 20% commission per referred customer, up to $85+ per sale.
 - [VEED](https://www.veed.io/) - [affiliate information](https://www.veed.io/affiliate) Online video editor. 20% of the first payment plus 20% recurring; bonus commissions up to 50%.
 
