@@ -119,7 +119,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Kartra](https://kartra.com/) - [affiliate information](https://kartra.com/partners/) Up to 40% recurring for the first 12 months.
 - [Know My Five](https://knowmyfive.com/) - [affiliate information](https://knowmyfive.com/affiliates) Big Five personality test with paid reports. US$6 per sale, one-time; 30-day link window; manual approval; monthly payouts by PayPal or Interac e-Transfer after a 30-day hold.
 - [Podia](https://www.podia.com/) - [affiliate information](https://affiliates.podia.com/) 30% on all sales through your link for the first 12 months; 90-day cookie; $50 minimum.
-- [Sidechair](https://sidechair.trading/) - [affiliate information](https://sidechair.io/creators/) Trading charts with an AI coach that teaches your own strategy. 30% recurring for life; 30-day cookie; no minimum payout; paid monthly by PayPal or Wise; free Pro for life for partners.
+- [Sidechair](https://sidechair.trading/) - [affiliate information](https://sidechair.trading/partners) Trading charts with an AI coach that teaches your own strategy. 30% recurring for life; 90-day cookie; no minimum payout; paid monthly by PayPal or Wise; free Pro for life for partners.
 - [Skillshare](https://www.skillshare.com/) - [affiliate information](https://www.skillshare.com/en/affiliates) 20% per new paying customer, up to $34; 30-day cookie; monthly payouts through Impact.
 - [systeme.io](https://systeme.io/) - [affiliate information](https://systeme.io/affiliate-program) 60% on every sale; recurring; $30 minimum.
 - [Teachable](https://www.teachable.com/) - [affiliate information](https://www.teachable.com/partners) 30% recurring for the first year; 30-day cookie.
