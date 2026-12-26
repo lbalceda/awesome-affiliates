@@ -260,6 +260,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 ## Videos
 
 - [CartViral](https://cartviral.com) - [affiliate information](https://cartviral.com/referral) 30% lifetime recurring referral link, 60-day cookie.
+- [RenderLion](https://renderlion.com/) - [affiliate information](https://renderlion.com/affiliates/) AI video generation from webpages, scripts and photos. 30% on eligible Pro, credit pack and top-up payments for 12 months from a new customer’s first payment. 30 days, last eligible click with consent. Monthly PayPal payouts in USD from $20 after a 30-day hold.
 - [Riverside](https://riverside.com/) - [affiliate information](https://riverside.com/affiliate-program) Podcast and video recording studio in the browser. Up to 20% commission per referred customer, up to $85+ per sale.
 - [VEED](https://www.veed.io/) - [affiliate information](https://www.veed.io/affiliate) Online video editor. 20% of the first payment plus 20% recurring; bonus commissions up to 50%.
 
