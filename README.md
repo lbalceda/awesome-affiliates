@@ -74,6 +74,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 ## Code
 
 - [Apify](https://apify.com/) - [affiliate information](https://apify.com/partners/affiliate) Platform and marketplace for web scraping and automation tools. 20% for the first 3 months, then 30%, up to $2,500 per customer; no time limit on commissions; monthly payouts.
+- [Bitpont](https://www.bitpont.com/) - [affiliate information](https://www.bitpont.com/referrals/) Onchain swaps and bridges with an API and MCP server. Referrers earn 20% of qualifying fees received after wallet attribution. Solana wallet required. Manual payouts in the fee token with no minimum.
 - [CSV SafeCheck](https://csv-safecheck.pages.dev/) - [affiliate information](https://csv-safecheck.pages.dev/affiliates) 10% referral links, manual approval, 7-day tracking.
 - [n8n](https://n8n.io/) - [affiliate information](https://n8n.io/affiliates/) 30% on n8n Cloud referrals for the first 12 months; €100 minimum.
 - [Piloterr](https://www.piloterr.com/) - [affiliate information](https://www.piloterr.com/affiliates) Web scraping API with ready-made endpoints, a headless browser and anti-bot bypass. 20% recurring for 12 months; 90-day last-click cookie; no application; monthly payouts from $50.
