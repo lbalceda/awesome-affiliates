@@ -132,6 +132,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [Teachable](https://www.teachable.com/) - [affiliate information](https://www.teachable.com/partners) 30% recurring for the first year; 30-day cookie.
 - [Thinkific](https://www.thinkific.com/) - [affiliate information](https://www.thinkific.com/affiliates/) 30% lifetime recurring; Plus plans pay $150 per month instead; 90-day cookie; $25 minimum.
 - [Udemy](https://www.udemy.com) - [affiliate information](https://www.udemy.com/affiliate/) Runs on Impact; applications reviewed within 3 to 4 business days; commission rate not published.
+- [YPAI Learn](https://learn.ypai.ai/) - [affiliate information](https://learn.ypai.ai/affiliates) Live AI classes, courses and 1:1 with experts. 20% in cash on everything a learner buys for 30 days; up to $1,000 per job referral; up to $2,500 per company; tracked by code, no cookie; $10 minimum.
 
 ## Events
 
