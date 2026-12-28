@@ -99,6 +99,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 
 ## Domains / Hosting
 
+- [Beamfar](https://beamfar.com/) - [affiliate information](https://beamfar.com/partners) Website monitoring that lists what changed before a site went down. 30% of net payments for 12 months; no cookie, so sign-up must start on the linked page; manual approval; 35-day hold; €50 minimum by SEPA, Wise or PayPal.
 - [bluehost](https://www.bluehost.com) - [affiliate information](https://www.bluehost.com/affiliates) $65 per qualified sale; 30-day cookie; manual approval; PayPal or direct deposit; runs on Impact.
 - [Cloudways](https://www.cloudways.com/) - [affiliate information](https://www.cloudways.com/en/web-hosting-affiliate-program.php) Up to $125 per sale, or $30 per sale plus 7% lifetime; recurring; 90-day cookie; $250 minimum by PayPal.
 - [DigitalOcean](https://www.digitalocean.com/) - [affiliate information](https://www.digitalocean.com/referral-program) $25 after the referral spends their first $25.
