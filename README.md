@@ -88,7 +88,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 - [SwapChan](https://swapchan.com/) - [affiliate information](https://swapchan.com/partners) Crypto swap aggregator with an embeddable widget, ?ref= links and an MCP server for AI agents. 5 bp (half the 0.1% swap fee) on every referred swap; 30-day cookie; instant signup.
 - [Termalin](https://termal.in/) - [affiliate information](https://termal.in/partners/) SSH client with an encrypted vault and cloud sync for desktop and mobile, with SFTP, RDP and VNC. 20% of Pro and Team payments for 12 months, 10% of a Lifetime licence once; new customers only; $50 minimum payout; bank transfer or USDC via Creem.
 - [TradeCopierAPI](https://tradecopierapi.com/) - [affiliate information](https://tradecopierapi.com/affiliate-program/) API that copies trades into MT4 and MT5 accounts. 10% of every payment, 15% from the 11th sale of a month; 60-day window; no approval; from 50 USDT; earning begins when live accounts open.
-- [xdataapi.io](https://xdataapi.io/) - [affiliate information](https://xdataapi.io/partners) Read-only X (Twitter) data API with an MCP server. 20% of each credit pack with no time limit, up to $5,000 a year; 30-day last-click cookie; no approval; 30-day hold; PayPal or bank transfer, $50 minimum, or 15% more as credits.
+- [xdataapi.io](https://xdataapi.io/) - [affiliate information](https://xdataapi.io/partners) Read-only X (Twitter) data API with an MCP server. 20% of each credit pack with no time limit, up to $5,000 a year; 60-day last-click cookie; no approval; 30-day hold; PayPal or bank transfer, $50 minimum, or 15% more as credits.
 
 ## Communication
 
