@@ -95,6 +95,7 @@ Affiliate, referral and partner programs, with their commission rates, cookie wi
 ## Communication
 
 - [FastComments](https://fastcomments.com) - [affiliate information](https://docs.fastcomments.com/guide-affiliates.html) Commenting system for websites and apps. 30% lifetime recurring on all referred revenue; monthly payouts by PayPal.
+- [Meetful](https://meetful.com/) - [affiliate information](https://meetful.com/partners) Browser video meetings with per-mic transcripts and booking links. 30% recurring for 12 months; 90-day cookie; automatic approval; $25 minimum monthly Net-15 via ACH, Stripe, PayPal or Wise.
 - [PuchiDen](https://puchiden.app) - [affiliate information](https://puchiden.app/blog/product-updates/our-affiliate-program-is-open/) Browser-based international calling. 10% of credit top-ups for 12 months; 30-day attribution window; manual approval; €20 minimum payout; PayPal or Payoneer.
 - [RingCentral](https://www.ringcentral.com/) - [affiliate information](https://affiliates.ringcentral.com/) Business phone, messaging and video. $100 per line sold on RingEX; $10 per RingEX free trial; 60-day cookie; applications subject to approval.
 
